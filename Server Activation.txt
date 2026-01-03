@@ -1,0 +1,5 @@
+cd '0 Fredly Sukrata'/'0 Classification_Machine Predictive Maintenance Classification'
+source final_project/bin/activate
+cd api
+uvicorn server:app --host 0.0.0.0 --port 8000
+ngrok http 8000
